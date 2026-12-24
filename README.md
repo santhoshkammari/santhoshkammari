@@ -14,6 +14,7 @@
 ## Tools
 
 - 🧩 [opencode-claude-agent-native](https://github.com/santhoshkammari/opencode-claude-agent-native) — Experimental OpenCode provider using Claude Code’s native tools.
+- 📊 [bloodsheet](https://github.com/santhoshkammari/bloodsheet) — Linux spreadsheet that looks like Excel online, starts in milliseconds and opens 10-million-row CSVs. Written in Blood.
 - 🔊 [phonon-dictation](https://github.com/santhoshkammari/phonon-dictation) — Hold F9, speak, release. Local push-to-talk dictation for Linux/X11, powered by Phonon-2 on CPU. No cloud, no API keys.
 
 ## What I'm Building With

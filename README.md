@@ -18,12 +18,6 @@
 - 🔊 [phonon-dictation](https://github.com/santhoshkammari/phonon-dictation) — Hold F9, speak, release. Local push-to-talk dictation for Linux/X11, powered by Phonon-2 on CPU. No cloud, no API keys.
 - 🧪 [otsl-table-api](https://github.com/santhoshkammari/otsl-table-api) — Agentic OTSL table-structure extraction: four-agent drafter/verifier/fixer loop, HTTP API + Swagger, markdown-first output.
 
-## What I'm Building With
-
-- **Claude Code + MCP** — Agentic dev workflows, custom tool servers
-- **DSPy / LLM pipelines** — Structured prompting, multi-step reasoning chains
-- **GPU infra** — Running vLLM on NVIDIA RTX PRO 6000 Blackwell (96GB VRAM)
-
 ## Connect
 
 [![GitHub](https://img.shields.io/badge/-Follow-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/santhoshkammari)

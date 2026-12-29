@@ -17,6 +17,5 @@
 
 - 🧩 [opencode-claude-agent-native](https://github.com/santhoshkammari/opencode-claude-agent-native) — Experimental OpenCode provider using Claude Code’s native tools.
 - 📊 [bloodsheet](https://github.com/santhoshkammari/bloodsheet) · [website](https://santhoshkammari.github.io/bloodsheet/) — Linux spreadsheet that looks like Excel online, starts in milliseconds and opens 10-million-row CSVs. Written in Blood.
-- 🔊 [phonon-dictation](https://github.com/santhoshkammari/phonon-dictation) — Hold F9, speak, release. Local push-to-talk dictation for Linux/X11, powered by Phonon-2 on CPU. No cloud, no API keys.
 - 🗣️ [bloodtalk](https://github.com/santhoshkammari/bloodtalk) · [website](https://santhoshkammari.github.io/bloodtalk/) — Fast speech-to-text on CPU for Linux. Hold a key, talk, it types. Speech engine, window and all in one 1 MB Blood program.
 - 🧪 [otsl-table-api](https://github.com/santhoshkammari/otsl-table-api) — Agentic OTSL table-structure extraction: four-agent drafter/verifier/fixer loop, HTTP API + Swagger, markdown-first output.

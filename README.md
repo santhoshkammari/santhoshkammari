@@ -2,6 +2,8 @@
 
 📍 **Hyderabad, India** | 🤖 **AI/ML Engineer** | ⚡ **Agentic toolbuilder**
 
+> "Move fast, build things, share them."
+
 ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Claude](https://img.shields.io/badge/-Claude-000000?style=flat-square&logo=anthropic&logoColor=white)
 ![MCP](https://img.shields.io/badge/-MCP-6C47FF?style=flat-square&logo=anthropic&logoColor=white)
@@ -22,7 +24,3 @@
 
 [![GitHub](https://img.shields.io/badge/-Follow-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/santhoshkammari)
 [![Gmail](https://img.shields.io/badge/-Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:santhoshkammari1999@gmail.com)
-
----
-
-> "Move fast, build things, share them."

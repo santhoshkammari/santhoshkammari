@@ -1,6 +1,6 @@
 # Hi, I'm Santhosh 👋 [![Gmail](https://img.shields.io/badge/-santhoshkammari1999@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:santhoshkammari1999@gmail.com) [![LinkedIn](https://img.shields.io/badge/-santhoshkammari-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/santhoshkammari)
 
-📍 **Hyderabad, India** | 🤖 **AI/ML Engineer** | ⚡ **Agentic toolbuilder**
+📍 **Hyderabad, India** | 🤖 **Senior Data Scientist** | ⚡ **Agentic toolbuilder**
 
 > "Move fast, build things, share them."
 

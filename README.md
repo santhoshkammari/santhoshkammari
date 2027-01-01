@@ -1,3 +1,12 @@
+<!--
+RULES FOR AGENTS. Read this before you edit this README. GitHub does not show this comment on the page.
+1. Do not list these repositories here: profile-assets, awesome-blood, santhoshkammari (this profile repository).
+   Images that are loaded from profile-assets may stay. Only the list entry is hidden.
+2. Do not list or mention private repositories. This file is public, and so is this comment in the raw source.
+3. When you update the repository list, keep these rules, and keep this comment at the top of the file.
+4. When the owner asks to hide another public repository, remove its entry and add its name to rule 1.
+-->
+
 # Hi, I'm Santhosh 👋 [![Gmail](https://img.shields.io/badge/-santhoshkammari1999@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:santhoshkammari1999@gmail.com) [![LinkedIn](https://img.shields.io/badge/-Santhosh_Kammari-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/santhosh-kammari)
 
 📍 **Hyderabad, India** | **Senior Data Scientist** | ⚡ **Agentic toolbuilder**
@@ -47,4 +56,3 @@
 
 - [scarlet](https://github.com/santhoshkammari/scarlet) — Fork of [parthchilwerwar/Scarlet](https://github.com/parthchilwerwar/Scarlet), a native code editor with AI agents inside.
 - [nemo-retriever](https://github.com/santhoshkammari/nemo-retriever) — Fork of [NVIDIA/NeMo-Retriever](https://github.com/NVIDIA/NeMo-Retriever), for extracting document content and metadata.
-- [profile-assets](https://github.com/santhoshkammari/profile-assets) — My GitHub contribution graph as an image, updated every week.

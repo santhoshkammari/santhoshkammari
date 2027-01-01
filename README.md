@@ -47,5 +47,4 @@
 
 - [scarlet](https://github.com/santhoshkammari/scarlet) — Fork of [parthchilwerwar/Scarlet](https://github.com/parthchilwerwar/Scarlet), a native code editor with AI agents inside.
 - [nemo-retriever](https://github.com/santhoshkammari/nemo-retriever) — Fork of [NVIDIA/NeMo-Retriever](https://github.com/NVIDIA/NeMo-Retriever), for extracting document content and metadata.
-- [awesome-blood](https://github.com/santhoshkammari/awesome-blood) — Fork of [hashgraph-online/awesome-blood](https://github.com/hashgraph-online/awesome-blood), a curated list of Blood projects.
 - [profile-assets](https://github.com/santhoshkammari/profile-assets) — My GitHub contribution graph as an image, updated every week.

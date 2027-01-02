@@ -24,6 +24,8 @@ RULES FOR AGENTS. Read this before you edit this README. GitHub does not show th
 
 ## Repositories
 
+Full generated index: [INDEX.md](./INDEX.md) (public repos).
+
 ### Blood apps
 
 - 🌐 [bloodbrowser](https://github.com/santhoshkammari/bloodbrowser) — Small, fast web browser for everyday use, with its own engine and built-in ad blocking.
